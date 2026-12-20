@@ -1,7 +1,7 @@
 # DevOps Monitor
 
 ## Project Overview
-A Flask application for monitoring server health, resource usage, and deployment status.
+A Flask-based DevOps application for monitoring server health, resource usage, and deployment status through a centralized dashboard.
 
 ## Architecture
 1. Client sends an HTTP request.
