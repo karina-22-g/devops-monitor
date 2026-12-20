@@ -20,6 +20,7 @@ def home():
 def health():
     return jsonify({
         "status": "healthy",
+        "version": "1.0.0",
         "application": APP_NAME,
         "timestamp": datetime.now().isoformat()
     })
