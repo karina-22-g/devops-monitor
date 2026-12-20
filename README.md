@@ -1,7 +1,7 @@
 # DevOps Monitor
 
 ## Project Overview
-A Flask web application deployed using Gunicorn and Nginx. It provides a homepage and a health-check endpoint.
+The DevOps Monitor provides a centralized platform for application deployment and server administration.
 
 ## Architecture
 1. Client sends an HTTP request.
