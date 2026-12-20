@@ -39,6 +39,8 @@ if [ "$DISK_USAGE" -gt 80 ]; then
 fi
 
 # Application Health Check
+HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1/health)
+echo "HTTP Response Code: $HTTP_STATUS" | tee -a "$LOG_FILE"
 if curl -fsS http://127.0.0.1/health > /dev/null; then
     echo "Application Health: HEALTHY" | tee -a "$LOG_FILE"
 else
